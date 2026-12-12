@@ -11,7 +11,6 @@
 , jack2
 , xorg
 , pcre2
-, pcre
 , libuuid
 , libselinux
 , libsepol

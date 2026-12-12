@@ -11,7 +11,6 @@
 , gtk3
 , xorg
 , pcre2
-, pcre
 , libuuid
 , libselinux
 , libsepol
@@ -44,7 +43,6 @@ mkShell {
     xorg.libXcursor
 
     pcre2
-    pcre
     libuuid
     libselinux
     libsepol

@@ -21,7 +21,6 @@
 , libthai
 , libuuid
 , libxkbcommon
-, pcre
 , pcre2
 , pkg-config
 , sqlite
@@ -63,7 +62,6 @@ stdenv.mkDerivation rec {
     libthai
     libuuid
     libxkbcommon
-    pcre
     pcre2
     sqlite
     webkitgtk_4_1

@@ -10,7 +10,6 @@
 , curl
 , xorg
 , pcre2
-, pcre
 , gtk3
 , libuuid
 , libselinux
@@ -53,7 +52,6 @@ stdenv.mkDerivation (finalAttrs: {
     xorg.libXdmcp
     xorg.libXtst
     pcre2
-    pcre
     libuuid
     libselinux
     libsepol

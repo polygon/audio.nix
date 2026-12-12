@@ -24,7 +24,6 @@
 , libsysprof-capture
 , libthai
 , libxkbcommon
-, pcre
 , pkg-config
 , python3
 , sqlite
@@ -69,7 +68,6 @@ stdenv.mkDerivation rec {
     libsysprof-capture
     libthai
     libxkbcommon
-    pcre
     python3
     sqlite
   ];
